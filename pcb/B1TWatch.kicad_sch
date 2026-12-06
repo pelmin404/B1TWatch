@@ -5094,7 +5094,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "KiCad_PEC11S:PEC11S9213KS0015"
+		(property "Footprint" "footprints:PEC11S9213KS0015"
 			(at 224.79 138.176 0)
 			(hide yes)
 			(show_name no)
@@ -5332,7 +5332,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "New_XIAO_Series_Footprints:XIAO-MG24-SMD"
+		(property "Footprint" "footprints:XIAO-MG24-SMD"
 			(at 227.33 50.8 0)
 			(hide yes)
 			(show_name no)

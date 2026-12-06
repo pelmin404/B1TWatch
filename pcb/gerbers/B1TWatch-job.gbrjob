@@ -3,9 +3,9 @@
     "GenerationSoftware": {
       "Vendor": "KiCad",
       "Application": "Pcbnew",
-      "Version": "10.0.2"
+      "Version": "10.0.8"
     },
-    "CreationDate": "2026-10-17T13:52:18-04:00"
+    "CreationDate": "2026-12-06T02:20:40-05:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -49,8 +49,18 @@
       "FilePolarity": "Positive"
     },
     {
+      "Path": "B1TWatch-B_Paste.gbr",
+      "FileFunction": "SolderPaste,Bot",
+      "FilePolarity": "Positive"
+    },
+    {
       "Path": "B1TWatch-F_Silkscreen.gbr",
       "FileFunction": "Legend,Top",
+      "FilePolarity": "Positive"
+    },
+    {
+      "Path": "B1TWatch-B_Silkscreen.gbr",
+      "FileFunction": "Legend,Bot",
       "FilePolarity": "Positive"
     },
     {
