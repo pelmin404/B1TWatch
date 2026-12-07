@@ -97,7 +97,7 @@ https://cad.onshape.com/documents/2afa68e4c552a283c9529ac2/w/dfcab9b504a71f546a1
 | SW1 | 1 |  |  | KiCad_PEC11S:PEC11S9213KS0015 | Rotary Encoder Mechanical 15 Quadrature (Incremental) Vertical | PEC11S-9213K-S0015 | https://www.bourns.com/docs/Product-Datasheets/PEC11S.pdf | https://www.digikey.com/en/products/detail/bourns-inc/PEC11S-9213K-S0015/3780156 | 3.64000 |
 | U1 | 1 |  |  | New_XIAO_Series_Footprints:XIAO-MG24-SMD | Seeed Studio XIAO MG24 Sense | 102010610 | https://files.seeedstudio.com/Bazaar/product_pdf/102010590.pdf | https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/102010610/25835832 | 10.90000 |
 | PCB | 5 |  |  |  |  |  |  |  | 0.64 |
-| Body | 1 |  |  |  | 9600 Resin |  |  |  | 0.87 |
-| Bracket | 2 |  |  |  | 9600 Resin |  |  |  | 0.32 |
-| Strap | 1 |  |  |  | TPU Plastic |  |  |  | 3.16 |
+| Body | 1 |  |  |  | 9600 Resin |  |  | https://cad.onshape.com/documents/2afa68e4c552a283c9529ac2/w/dfcab9b504a71f546a13c995/e/37e4c21f5a91bb8d977c6296?renderMode=0&uiState=6b161a105c25a46e11217415 | 0.87 |
+| Bracket | 2 |  |  |  | 9600 Resin |  |  | https://cad.onshape.com/documents/2afa68e4c552a283c9529ac2/w/dfcab9b504a71f546a13c995/e/37e4c21f5a91bb8d977c6296?renderMode=0&uiState=6b161a105c25a46e11217415 | 0.32 |
+| Strap | 1 |  |  |  | TPU Plastic |  |  | https://cad.onshape.com/documents/2afa68e4c552a283c9529ac2/w/dfcab9b504a71f546a13c995/e/37e4c21f5a91bb8d977c6296?renderMode=0&uiState=6b161a105c25a46e11217415 | 3.16 |
 | Total including shipping and tax |  |  |  |  |  |  |  |  | 69.09 |
