@@ -100,4 +100,4 @@ https://cad.onshape.com/documents/2afa68e4c552a283c9529ac2/w/dfcab9b504a71f546a1
 | Body | 1 |  |  |  | 9600 Resin |  |  |  | 0.87 |
 | Bracket | 2 |  |  |  | 9600 Resin |  |  |  | 0.32 |
 | Strap | 1 |  |  |  | TPU Plastic |  |  |  | 3.16 |
-| Total |  |  |  |  |  |  |  |  | 69.09 |
+| Total including shipping and tax |  |  |  |  |  |  |  |  | 69.09 |
