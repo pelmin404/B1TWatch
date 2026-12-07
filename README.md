@@ -96,3 +96,8 @@ https://cad.onshape.com/documents/2afa68e4c552a283c9529ac2/w/dfcab9b504a71f546a1
 | R9 | 1 | 1k |  | Resistor_SMD:R_0603_1608Metric | 1 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Moisture Resistant Thick Film | RC0603FR-071KL | https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L | https://www.digikey.com/en/products/detail/yageo/RC0603FR-071KL/726843 | 0.11000 |
 | SW1 | 1 |  |  | KiCad_PEC11S:PEC11S9213KS0015 | Rotary Encoder Mechanical 15 Quadrature (Incremental) Vertical | PEC11S-9213K-S0015 | https://www.bourns.com/docs/Product-Datasheets/PEC11S.pdf | https://www.digikey.com/en/products/detail/bourns-inc/PEC11S-9213K-S0015/3780156 | 3.64000 |
 | U1 | 1 |  |  | New_XIAO_Series_Footprints:XIAO-MG24-SMD | Seeed Studio XIAO MG24 Sense | 102010610 | https://files.seeedstudio.com/Bazaar/product_pdf/102010590.pdf | https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/102010610/25835832 | 10.90000 |
+| PCB | 5 |  |  |  |  |  |  |  | 0.64 |
+| Body | 1 |  |  |  | 9600 Resin |  |  |  | 0.87 |
+| Bracket | 2 |  |  |  | 9600 Resin |  |  |  | 0.32 |
+| Strap | 1 |  |  |  | TPU Plastic |  |  |  | 3.16 |
+| Total |  |  |  |  |  |  |  |  | 69.09 |
