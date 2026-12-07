@@ -543,7 +543,7 @@
       "netlist": "",
       "plot": "gerbers/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../cad/B1TWatch.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
