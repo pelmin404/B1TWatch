@@ -79,6 +79,8 @@ To change the minimum and maximum brightness, enter the Configuration mode and s
 
 ### Format:
 To change the time format, enter the Configuration mode and select the Format menu, then press the crown once. The middle row will then show a binary 12 or 24, indicating the corresponding current time format. Rotate the crown either way to change it, and press it once to confirm changes.
+## Onshape Link:
+https://cad.onshape.com/documents/2afa68e4c552a283c9529ac2/w/dfcab9b504a71f546a13c995/e/37e4c21f5a91bb8d977c6296?renderMode=0&uiState=6b161a105c25a46e11217415
 
 ## BOM:
 | Reference | Qty | Value | Exclude from Board | Footprint | Description | MPN | Datasheet | DigiKey link | Unit price in USD as of December 6, 2026 |
