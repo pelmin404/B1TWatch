@@ -81,7 +81,7 @@ To change the minimum and maximum brightness, enter the Configuration mode and s
 To change the time format, enter the Configuration mode and select the Format menu, then press the crown once. The middle row will then show a binary 12 or 24, indicating the corresponding current time format. Rotate the crown either way to change it, and press it once to confirm changes.
 
 ## BOM:
-| Reference | Qty | Value | Exclude from Board | Footprint | Description | MPN | Datasheet | DigiKey link | Unit price in USD as of December 3, 2026 |
+| Reference | Qty | Value | Exclude from Board | Footprint | Description | MPN | Datasheet | DigiKey link | Unit price in USD as of December 6, 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | BT1 | 1 |  | Excluded from board |  | 3.7 V Lithium-Ion Battery Rechargeable (Secondary) 500mAh | 1578 | https://cdn-shop.adafruit.com/product-files/1578/C1854+PKCell+Datasheet+Li-Polymer+503035+500mAh+3.7V+with+PCM.pdf | https://www.digikey.com/en/products/detail/adafruit-industries-llc/1578/5054539 | 7.95000 |
 | BZ1 | 1 |  |  | Buzzer_Beeper:Buzzer_Murata_PKLCS1212E | Buzzers Transducer, Externally Driven Piezo 1.5 V 4kHz 84dB @ 1.5V, 10cm Surface Mount Solder Pads | PKLCS1212E4001-R1 | https://pim.murata.com/asset/pim4/piezoelectricSounderBuzzer/SPEC_PKLCS1212E4001-R1_PDF_PIEZOELECTRICSOUNDERBUZZER?lastModifiedDatetime=20250707192319 | https://www.digikey.com/en/products/detail/murata-electronics/PKLCS1212E4001-R1/1219314 | 1.24000 |
