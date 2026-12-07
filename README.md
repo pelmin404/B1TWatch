@@ -1,17 +1,23 @@
 # B1TWatch - WIP
 ### A low power, Li-ion/LiPo battery powered binary watch with an exposed PCB, automatic brightness, and interactive settings based on a Seeed Studio XIAO MG24 Sense
-<img width="509" height="433" alt="image" src="https://github.com/user-attachments/assets/1a8aa88f-2b9a-4127-970f-969d3fdcbb0a" />
+
+<img width="1062" height="700" alt="image" src="https://github.com/user-attachments/assets/5eefd64e-b795-46d9-84a8-feb66d99785d" />
 
 ## 🛠️ Size and design:
-The board is 5 cm wide and 4.25 cm tall, with chamfered corners, and is meant to be press-fitted into a strap with a battery. For customization purposes it has an empty space on its bottom left corner reserved for graphics or extra components. By default the board has no silkscreen besides settings markings in "Silkscreen" font.
+The board is 5 cm wide and 4.25 cm tall, with chamfered corners, and is meant to be press-fitted into a strap with a battery. For customization purposes it has an empty space on its bottom left corner reserved for graphics or extra components. By default the board has no silkscreen besides setting markings in "Silkscreen" font and a logo.
+
+<img width="1724" height="1050" alt="B1TWatch" src="https://github.com/user-attachments/assets/1c01ef4d-92fb-4929-9f4a-62277a24d6fc" />
+
+<img width="3508" height="2480" alt="image" src="https://github.com/user-attachments/assets/09ba27d6-5bd2-4a2d-b1ae-de34f5580cf9" />
+
 
 ## ⚡ Power:
-Because the board is using a Seeed Studio XIAO MG24 Sense, any battery that complies with [this guide](https://wiki.seeedstudio.com/xiao_mg24_getting_started/#battery-usage) can be connected to the JST connector present on the board.
+Because the board is using a Seeed Studio XIAO MG24 Sense, any battery that complies with [this guide](https://wiki.seeedstudio.com/xiao_mg24_getting_started/#battery-usage) can be connected to the JST connector present on the board, but a recommended battery is shown on the BOM.
 
 **However the user needs to make sure that the positive and negative terminals on the female JST connector of the battery are in the right orientation by confirming that the side of the male JST connector on the board that will be connected to the positive wire has a trace connecting it to the XIAO. Otherwise permanent damage may be caused**
 
 ## 🎨 Customization:
-The provided .ino file has lots of comments that explain what each part does and what values to change for customization. Along software, the PCB can be customized as well, mainly by using the reserved empty space. However if extra electronic components are added, the XIAO's current limits have to be accounted for.
+The provided .ino file has lots of comments that explain what each part does and what values to change for customization. Along software, the PCB can be customized as well, mainly by using the reserved empty space that contains the logo by default. However if extra electronic components are added, the XIAO's current limits have to be accounted for.
 
 ## ⚙️ Manual:
 In this manual, the rotary encoder will be referred to as a watch crown.
